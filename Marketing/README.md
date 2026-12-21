@@ -237,3 +237,28 @@
 
 * Feedback insights report with top improvement areas.
 
+
+---
+
+## **11. Sponsor Overlap Across Newsletters and Podcasts**
+
+**Goal:** Find brands that sponsor both newsletters and podcasts about software engineering.
+
+**Data Needed:**
+
+* Download `publications.json` from [B2B Influencers](https://b2binfluencer.marketing/data/) and record the download date.
+* Use the publication ID, format (`kind`), topics and sponsor records.
+
+**Steps:**
+
+1. Filter for the `software-engineering` topic. Count all publications by format before expanding the sponsor records.
+2. Keep records marked `sponsor`. Trim spaces, ignore case and count each brand once per publication.
+3. Build a table with one row per brand and separate columns for newsletter and podcast counts.
+4. Divide the number of brands in both formats by the number in either format. Check the source quotes for a few matches and flag ambiguous names.
+5. Report how many publications in each format have sponsor records. A missing record does not establish that a publication has no sponsors.
+
+**Tools:** Python or SQL, Excel.
+
+**Deliverable:**
+
+* A table of shared sponsors, an overlap percentage and a short note on how uneven coverage affects the comparison.
